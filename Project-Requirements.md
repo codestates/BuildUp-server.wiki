@@ -1,5 +1,5 @@
 ### 프로젝트 요구사항
-## Bare minimum requirements
+## Bare minimum
 * 회원가입    
 * 로그인 기능(로그인, 로그아웃, 마이페이지)    
 * 현재 날씨정보 제공 및 날씨에 따른 View 변화    

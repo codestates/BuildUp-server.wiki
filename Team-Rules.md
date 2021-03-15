@@ -18,7 +18,7 @@
 > 예시: bugfix/#31/login    
 
 ### 4. 커밋 양식
-* 동작 edit:기능/폴더명/파일명(확장자 제외)
+* 동작 edit:기능/폴더명/파일명
 > FE 예시: add edit: feature/component/login    
 > BE 예시: fix edit: feature/controller/logout    
 

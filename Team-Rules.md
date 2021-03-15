@@ -17,17 +17,17 @@
 * bugfix/[#이슈번호]/[기능이름]
 > 예시: bugfix/#31/login    
 
-### 4. 커밋 양식
-* 동작 edit:기능/폴더명/파일명
-> FE 예시: add edit: feature/component/login    
-> BE 예시: fix edit: feature/controller/logout    
+### 4. 커밋 작성규칙
+* [이슈번호]-[동작] edit:[기능 또는 파일명]
+> FE 예시: 11-add edit:login    
+> BE 예시: 24-fix edit:logout    
 
 ### 5. PR 제목형식
-* [Client/Server/Database] / [#이슈번호] / [edit:수정한 파일명]
+* [Client/Server/Database] / [#이슈번호] / edit: [수정한 파일명]
 > FE 예시: [Client] / #11 / edit: login    
 > BE 예시: [Server] / #24 / edit: logout    
 
-* PR 내용은 Issue Card를 참고하여 작성할 것.
+* PR 내용은 Issue Card를 참고하여 작성합니다.
 
 ### 6. ESlint
 

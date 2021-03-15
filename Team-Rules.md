@@ -10,9 +10,9 @@
 
 
 ### 3. 깃 브랜치 생성규칙
-* feature/[#이슈번호]/[기능이름]
-> FE 예시: feature/#11/login    
-> BE 예시: feature/#21/logout    
+* feature/[이슈번호]-[기능이름]
+> FE 예시: feature/11-login    
+> BE 예시: feature/21-logout    
 
 * bugfix/[#이슈번호]/[기능이름]
 > 예시: bugfix/#31/login    

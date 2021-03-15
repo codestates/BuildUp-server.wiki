@@ -5,10 +5,6 @@
 ### 2. Issue 형식
 * Issue Card
 ```js
-### ISSUE
-- Group: `client`
-- Type: `feature`
-- Detail: fix actions from 
 
 ````
 

@@ -3,6 +3,3 @@
 <TITLE IMG>
 
 ## About
-설명...
-
-URL주소

@@ -53,6 +53,15 @@ Urgency: High, Middle, Low
 
 ### 6. ESlint
 **Client Eslint, prettier settings**
+devDependncy로 node packages를 설치해야 합니다.
+````
+npm install prettier --save-dev
+npm install eslint-config-prettier --save-dev
+npm install eslint-plugin-prettier --save-dev
+````
+    
+다음으로 package.json의 eslintConfig가 아래와 일치하는지 확인하세요.    
+그리고 prettierrc.json이 다음과 일치하는지 확인합니다.
 ```js
 // package.json
 {

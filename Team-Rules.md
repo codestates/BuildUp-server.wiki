@@ -2,9 +2,31 @@
 ### 1. 기본규칙
 * 특이사항 발생시 팀원들이 알 수 있도록 당일 회의시작 30분 전까지 팀장에게 알립니다.
 
-### 2. Issue 형식
-* Issue Card
-```js
+### 2. Issue Card 형식
+````
+## Fill the title according to the below form
+[Client/Server/Database] / [#이슈번호] / edit: [수정한 파일명]
+
+## ISSUE
+* Group: client, server, database
+* Type: add, fix, delete
+* Detail: fix actions from group
+
+## TODO
+- [x] Job1
+- [x] Job2
+- [x] Job3
+
+## Estimated time
+> Pick one of the below
+> 0.5h / 1h / 1.5h / 2h / 2.5h / 3h
+
+## Labels
+Estimated time: E: 1h
+Group : client, server
+Sprint: Sprint__NUMBER__
+Urgency: High, Middle, Low
+
 
 ````
 

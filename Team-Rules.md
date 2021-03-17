@@ -60,5 +60,3 @@ Urgency: High, Middle, Low
 ### 7. node, nvm version
 * Node v14.16.0.
 * NPM v6.14.11
-
-### 8. File, Folder 

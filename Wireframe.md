@@ -53,4 +53,19 @@
  
 
 ## Server Workflow
-와이어프레임 사진을 업로드하세요.
+
+<details>
+<summary>Wireframe 1</summary>
+<div markdown="1">
+<img src = "https://user-images.githubusercontent.com/67426853/111476142-367abe00-8771-11eb-89bd-1a17988ca884.png" />
+</div>
+</details>
+
+<details>
+<summary>Wireframe 2</summary>
+<div markdown="1">
+ 
+</div>
+</details>
+ 
+

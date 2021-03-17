@@ -52,9 +52,25 @@ Urgency: High, Middle, Low
 * PR 내용은 Issue Card를 참고하여 작성합니다.
 
 ### 6. ESlint
-
+**Client Eslint, prettier settings**
 ```js
+// package.json
+{
+  "extends": [
+    "react-app",
+    "plugin:prettier/recommend"
+ ]
+}
 
+// .prettierrc.json
+{
+  "singleQuote": false,
+  "semi": true,
+  "useTabs": false,
+  "tabWidth": 2,
+  "trailingComma": "all",
+  "printWidth": 80
+}
 ````
 
 ### 7. node, nvm version

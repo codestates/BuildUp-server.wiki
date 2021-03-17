@@ -71,6 +71,18 @@ Urgency: High, Middle, Low
   "trailingComma": "all",
   "printWidth": 80
 }
+
+// VSCode settings.json
+{
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": true,
+        "source.fixAll": true,
+    },
+    "editor.formatOnSave": true,
+    // ESLint, Prettier의 Autofix on Save가 작동하지 않으면,
+    // 다음 코드를 입력하여 Formatter를 Prettier로 설정해야 한다.
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+}
 ````
 
 ### 7. node, nvm version

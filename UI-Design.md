@@ -23,8 +23,8 @@
 <details>
 <summary>캘린더</summary>
 <div markdown="1">
-    <div>- Todo list:Day</div>
-    <div>- Todo list:Week</div>
-    <div>- Todo list:Month</div>
+    <div> - Todo list:Day</div>
+    <div> - Todo list:Week</div>
+    <div> - Todo list:Month</div>
 </div>
 </details>

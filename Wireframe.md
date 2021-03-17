@@ -57,14 +57,14 @@
 <details>
 <summary>Wireframe 1</summary>
 <div markdown="1">
-<img src = "https://user-images.githubusercontent.com/67426853/111476142-367abe00-8771-11eb-89bd-1a17988ca884.png" />
+<img src = "https://user-images.githubusercontent.com/67426853/111478912-d8030f00-8773-11eb-8848-9ae62da83c39.jpg" />
 </div>
 </details>
 
 <details>
 <summary>Wireframe 2</summary>
 <div markdown="1">
- 
+<img src = "https://user-images.githubusercontent.com/67426853/111478678-a38f5300-8773-11eb-9d0a-197f657b472d.jpg" />
 </div>
 </details>
  

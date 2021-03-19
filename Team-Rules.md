@@ -117,6 +117,12 @@ package.json의 eslintConfig와 prettierrc.json이 아래내용과 일치하는�
 **FontAwesome 적용방법**
     [How to using FontAwesome?](https://fontawesome.com/how-to-use/on-the-web/using-with/react)
 
+### 8. 케로셀()
+client에서 케로셀 기능이 구현되었습니다. Client에서 npm start를 하셔서 확인하실 경우 아래의 라이브러리를 설치해줘야합니다.
+```js
+npm install react-transition-group --save
+```
+
 ### 8. node, nvm version
 * Node v14.16.0.
 * NPM v7.6.3

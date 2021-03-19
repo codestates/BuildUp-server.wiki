@@ -92,7 +92,29 @@ package.json의 eslintConfig와 prettierrc.json이 아래내용과 일치하는�
     "editor.defaultFormatter": "esbenp.prettier-vscode",
 }
 ````
+### 7. FontAwesome
+ Redux로 제작 된 client에서 font를 보기 위해 client폴더에 아래 명령어로 설치해줘야합니다.
 
-### 7. node, nvm version
+```js
+  npm i --save @fortawesome/fontawesome-svg-core
+  npm install --save @fortawesome/free-solid-svg-icons
+  npm install --save @fortawesome/react-fontawesome
+
+ //Optional
+  npm install --save @fortawesome/free-brands-svg-icons
+  npm install --save @fortawesome/free-regular-svg-icons
+```
+그 다음, package.json에 다음과 같은 내용이 추가 되어있는지 확인합니다.
+
+```js
+"dependencies": {
+    "@fortawesome/fontawesome-svg-core": "^1.2.35",
+    "@fortawesome/free-brands-svg-icons": "^5.15.3",
+    "@fortawesome/free-regular-svg-icons": "^5.15.3",
+    "@fortawesome/free-solid-svg-icons": "^5.15.3",
+    "@fortawesome/react-fontawesome": "^0.1.14",
+``` 
+
+### 8. node, nvm version
 * Node v14.16.0.
 * NPM v7.6.3

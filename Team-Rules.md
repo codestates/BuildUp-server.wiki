@@ -95,4 +95,4 @@ package.json의 eslintConfig와 prettierrc.json이 아래내용과 일치하는�
 
 ### 7. node, nvm version
 * Node v14.16.0.
-* NPM v6.14.11
+* NPM v7.6.3

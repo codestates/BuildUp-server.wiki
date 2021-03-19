@@ -114,6 +114,8 @@ package.json의 eslintConfig와 prettierrc.json이 아래내용과 일치하는�
     "@fortawesome/free-solid-svg-icons": "^5.15.3",
     "@fortawesome/react-fontawesome": "^0.1.14",
 ``` 
+**FontAwesome 적용방법**
+[How to using FontAwesome?](https://fontawesome.com/how-to-use/on-the-web/using-with/react)
 
 ### 8. node, nvm version
 * Node v14.16.0.

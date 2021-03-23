@@ -1,6 +1,6 @@
 # 프로젝트 소개
 ## BuildUp
-<img src="https://drive.google.com/uc?export=view&id=1l-cvsOltC1QdAuz6pXDh6t59oDi4orUH"/>
+<img src="https://drive.google.com/uc?export=view&id=1l-cvsOltC1QdAuz6pXDh6t59oDi4orUH" width=300px/>
 
 ## About
 Build-Up은 학생, 직장인, 개발자 등 다양한 사람들의 일정 관리를 도주는 서비스입니다.    

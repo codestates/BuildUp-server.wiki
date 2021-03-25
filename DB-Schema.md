@@ -1,2 +1,2 @@
 ## BuildUp DB Schema
-![스크린샷 2021-03-17 오후 8 51 43](https://user-images.githubusercontent.com/67426853/111476018-0d5a2d80-8771-11eb-9e74-90da1fb3dc4e.png)
+![스크린샷, 2021-03-25 23-01-14](https://user-images.githubusercontent.com/75592608/112485919-bed70f80-8dbe-11eb-80a9-5fd96c2b01c5.png)

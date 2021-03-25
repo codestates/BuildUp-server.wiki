@@ -7,8 +7,7 @@
 * CRUD 기능이 담긴 캘린더    
 
 ## Advanced
-* 메인 페이지 TODO    
-* 캘린더 위젯    
+* Weekly, Monthly캘린더를 캐러셀(carousel)을 이용해 전환   
 * 게시판    
 
 ## Nightmare

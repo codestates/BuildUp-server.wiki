@@ -24,11 +24,13 @@
       * React 기반 인피니티 스크롤 형식의 Carousel 구현
       * 선택한 날짜를 Redux 전역상태로 설정하여 Week, Month Page의 구성이 실시간 반영되도록 구현
       * Todo 리스트를 Redux 전역상태로 설정하여 Day, Week, Month Page의 CRUD 작업이 여러 컴포넌트에 동시에 반영되도록 UI설계 및 로직 구현
+      * Day Page의 Drag and Drop 기능을 React, Javascript, CSS으로 구현
    6. Modal
       * Login, Sign in, Todo Manager 모달창 컴포넌트 제작 및 UI구현
       * Modal 상태 및 타입을 Redux 전역상태로 설정하여 Login, Sign in와 Day, Week, Month Page와 상호작용할 수 있도록 설계 및 로직 구현
       * Login, Sign in, Todo Manager의 Input과 Textarea 각 항목별 유효성 검사 및 에러 메시지 출력 기능 구현
       * Todo Manager의 CRUD 작업에 따른 변경사항이 Day, Week, Month Page에 즉시 반영되도록 UI 설계 및 로직 구현
+      * Todo 리스트의 Drag and Drop 기능을 React, Javascript, CSS으로 구현
    7. CSS
       * Main Page CSS 레이아웃 스타일, 애니메이션 작업 및 검수
       * Modal CSS 레이아웃 스타일, 애니메이션 작업 및 검수

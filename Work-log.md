@@ -1,5 +1,3 @@
-# Work log
-
 <details>
 <summary>정진규</summary>
 <div markdown="1">

@@ -14,11 +14,13 @@
 <summary>메인페이지</summary>
 <div markdown="1">
     <div> - Carousel </div>
-    <div> - `Todo list:Day`</div>
+`Todo list:Day`
 <img src="https://drive.google.com/uc?export=view&id=17EsIVWIu6brCYZFT7jM6ZzezxFQ3y0h-">
-    <div> - `Todo list:Week`</div>
+
+`Todo list:Week`
 <img src="https://drive.google.com/uc?export=view&id=1dlf1IqOqemRP8h8IIdiKb8dK0ctIRce2">
-    <div> - `Todo list:Month`</div>
+
+`Todo list:Month`
 <img src="https://drive.google.com/uc?export=view&id=1S-G_GSe5sBiuFHBjdZLR-UkbjAv6RlSp">
 </div>
 

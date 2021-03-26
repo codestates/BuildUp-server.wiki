@@ -1,18 +1,22 @@
+<details>
 <summary>시작화면</summary>
 <div markdown="1">
  <span><img src="https://drive.google.com/uc?export=view&id=1_dnc6zqRBpSn3VbMV1t7ylWOozkajunm"></span>
 </div>
+</details>
 
 <details>
 <summary>회원가입, 로그인</summary>
 <div markdown="1">
  <span><img src="https://drive.google.com/uc?export=view&id=14CLQ4dBYbEg8c1G1Lud3Je55N00HVekU"></span>
+</div>
 </details>    
 
 <details>
 <summary>로그아웃</summary>
 <div markdown="1">
  <span><img src="https://drive.google.com/uc?export=view&id=1Tk4tpQaMwDuaeCD7Z5xwKBXEe2BoRe_S"></span>
+</div>
 </details>    
 
 

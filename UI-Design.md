@@ -44,6 +44,6 @@
 <details>
 <summary>마이페이지</summary>
 <div markdown="1">
- <span>여기다 이미지 넣으면됨</span>
+ <span><img src="https://drive.google.com/uc?export=view&id=19CQ_G0YKm5jJY8rFN2DbNCkVD27V__CA"></span>
 </div>
 </details>    

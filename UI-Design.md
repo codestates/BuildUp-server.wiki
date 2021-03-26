@@ -15,7 +15,8 @@
 <details>
 <summary>메인페이지</summary>
 <div markdown="1">
-    <div> - Carousel </div>
+### Carousel
+
 ### Todo list:Day
 <img src="https://drive.google.com/uc?export=view&id=17EsIVWIu6brCYZFT7jM6ZzezxFQ3y0h-">
 

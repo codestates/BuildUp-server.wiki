@@ -25,6 +25,7 @@
       * 선택한 날짜를 Redux 전역상태로 설정하여 Week, Month Page의 구성이 실시간 반영되도록 구현
       * Todo 리스트를 Redux 전역상태로 설정하여 Day, Week, Month Page의 CRUD 작업이 여러 컴포넌트에 동시에 반영되도록 UI설계 및 로직 구현
       * Day Page의 Drag and Drop 기능을 React, Javascript, CSS으로 구현
+      * 로그인 후 Summary 화면의 통계를 전역상태 TodoItems 기반으로 작업하여 Todo CRUD 변경사항이 즉시 반영되도록 UI 설계 및 로직 구현 
    6. Modal
       * Login, Sign in, Todo Manager 모달창 컴포넌트 제작 및 UI구현
       * Modal 상태 및 타입을 Redux 전역상태로 설정하여 Login, Sign in와 Day, Week, Month Page와 상호작용할 수 있도록 설계 및 로직 구현

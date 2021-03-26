@@ -1,9 +1,7 @@
-<details>
 <summary>시작화면</summary>
 <div markdown="1">
  <span><img src="https://drive.google.com/uc?export=view&id=1_dnc6zqRBpSn3VbMV1t7ylWOozkajunm"></span>
-</details>    
-
+</div>
 
 <details>
 <summary>회원가입, 로그인</summary>

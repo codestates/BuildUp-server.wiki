@@ -1,16 +1,22 @@
 <details>
-<summary>마이페이지</summary>
+<summary>시작화면</summary>
 <div markdown="1">
- <span>여기다 이미지 넣으면됨</span>
-</div>
+ <span><img src="https://drive.google.com/uc?export=view&id=1_dnc6zqRBpSn3VbMV1t7ylWOozkajunm"></span>
 </details>    
+
 
 <details>
 <summary>회원가입, 로그인</summary>
 <div markdown="1">
- <span><img src="https://drive.google.com/uc?export=view&id=1XFUVP5MPVHHorxwwgM98lww49PBae5tT"></span>
-</div>
+ <span><img src="https://drive.google.com/uc?export=view&id=14CLQ4dBYbEg8c1G1Lud3Je55N00HVekU"></span>
 </details>    
+
+<details>
+<summary>로그아웃</summary>
+<div markdown="1">
+ <span><img src="https://drive.google.com/uc?export=view&id=1Tk4tpQaMwDuaeCD7Z5xwKBXEe2BoRe_S"></span>
+</details>    
+
 
 <details>
 <summary>메인페이지</summary>
@@ -31,6 +37,11 @@
 ### Summary
 <img src="https://drive.google.com/uc?export=view&id=1lfkwXF4pZpEyIpW2LFQfwAjRpmq4fImu">
 </div>
-
-  
 </details>
+
+<details>
+<summary>마이페이지</summary>
+<div markdown="1">
+ <span>여기다 이미지 넣으면됨</span>
+</div>
+</details>    

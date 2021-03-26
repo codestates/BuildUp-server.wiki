@@ -43,6 +43,19 @@
 <summary>전성재</summary>
 <div>
 
+- Position: Front-End
+- Skills: 
+- Contributions
+  * SR
+  * Front
+</div>
+</details>
+
+
+<details>
+<summary>홍성현</summary>
+<div>
+
 - Position: Back-End
 - Skills: Node.js, Express, MySQL, Sequelize
 - Contributions

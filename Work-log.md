@@ -83,9 +83,7 @@
   * Back
     + Node-Nginx 서버 구현
     + User Controller(login, signup, userinfo)
-    + token 관련 기능
-    + 인증 middleware 작성
-    + Router 작성
-    + 배포 및 서버 설정 관리
+    + JWT를 이용해 토큰 인증 방식 구현
+    + 클라이언트, 서버 배포
 </div>
 </details>

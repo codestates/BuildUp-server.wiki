@@ -123,6 +123,6 @@ client에서 케로셀 기능이 구현되었습니다. Client에서 npm start�
 npm install react-transition-group --save
 ```
 
-### 8. node, nvm version
+### 9. node, nvm version
 * Node v14.16.0.
 * NPM v7.6.3
